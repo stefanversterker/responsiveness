@@ -12,24 +12,89 @@ Table of Contents:
     1. Global Styles
 ////////////////////////*/
 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --peach: #F9C48B;
+    --atomic-tangerine: #F69051;
+    --burnt-sienna: #F26D40;
+    --black-bean: #260803;
+    --sea-shell: #FDEFEC;
+}
+
+html {
+    font-size: 12px;
+}
+
 body {
     font-family: 'Dosis', sans-serif;
     font-weight: 400;
+    background-color: var(--peach);
+    /*border: 3px dashed green;*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+}
+
+img {
+    width: 100%;
 }
 
 /*////////////////////////
     2. Typography
 ////////////////////////*/
 
+p {
+    margin: .5em 0;
+}
+
+h2 {
+    margin: 0 0 .75em 0;
+}
 
 
 /*////////////////////////
     3. Areas
 ////////////////////////*/
 
+.section-box {
+    /*border: 3px dashed red;*/
+    display: flex;
+    flex-direction: column;
+    /*max-width: 1000px;*/
+    background-color: var(--sea-shell);
+    margin: 1em;
+    padding: 1em;
+    border-radius: .5em;
 
+}
 
 
 /*////////////////////////
     2. Media Queries
 ////////////////////////*/
+
+@media screen and (min-width: 768px) {
+    html {
+        font-size: 14px;
+    }
+
+    body{
+        background-color: var(--atomic-tangerine);
+    }
+}
+
+@media screen and (min-width: 992px) {
+    html {
+        font-size: 16px;
+    }
+
+    body {
+        background-color: var(--burnt-sienna);
+    }
+}
